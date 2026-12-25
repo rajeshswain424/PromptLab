@@ -1,0 +1,11 @@
+# Secrets: never commit API keys
+.env
+.env.*
+
+# Downloaded packages and build output
+node_modules/
+dist/
+*.exe
+
+# Editor settings
+.vscode/
