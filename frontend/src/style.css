@@ -57,6 +57,23 @@ h1 {
   background: #eceff3;
 }
 
+/* The model's thinking: quieter than the answer */
+.thinking {
+  max-width: 80%;
+  padding: 8px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #5b6673;
+  border: 1px solid #d9dde3;
+  border-radius: 10px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.thinking summary {
+  cursor: pointer;
+}
+
 .hint {
   margin: 0;
   color: #5b6673;
